@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kya Zaw Thowai · Development Practitioner &amp; Researcher</title>
+<meta name="description" content="Kya Zaw Thowai (ক্য জ থোয়াইং) — Center In-charge of the EARN Project at Tahzingdong, working on skills and livelihoods in Bandarban, Chittagong Hill Tracts. Background in industrial and production engineering, machine learning and operations research.">
+<meta property="og:title" content="Kya Zaw Thowai">
+<meta property="og:description" content="Skills, livelihoods and data-driven development in the Chittagong Hill Tracts.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0b1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234f46e5'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23fff' font-family='Georgia' font-weight='700'>KZ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b1e;--bg2:#121233;--card:#171742;--ink:#f5f4ff;--muted:#b4b2dc;--line:#2c2c6b;
+--p:#8b5cf6;--b:#38bdf8;--g:#34d399;--o:#fb923c;--k:#f472b6;
+--grad:linear-gradient(120deg,#8b5cf6,#38bdf8 55%,#34d399)}
+[data-theme="light"]{--bg:#fbfaff;--bg2:#f1eeff;--card:#fff;--ink:#17153b;--muted:#5b5990;--line:#dcd6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0}
+a{color:var(--b)}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}.section{padding:90px 24px}
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;align-items:center;gap:24px;padding:14px 28px;background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font:700 22px Fraunces,serif;text-decoration:none;color:var(--ink)}.brand span{color:var(--o)}
+.nav nav{margin-left:auto;display:flex;gap:22px}.nav nav a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}.nav nav a:hover{color:var(--ink)}
+.theme{border:1px solid var(--line);background:var(--card);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(1200px 600px at 20% 0%,#2a1a6e 0%,transparent 60%),var(--bg)}
+[data-theme="light"] .hero{background:radial-gradient(1200px 600px at 20% 0%,#e4dcff 0%,transparent 60%),var(--bg)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:float 14s ease-in-out infinite}
+.b1{width:420px;height:420px;background:var(--p);top:8%;right:6%}
+.b2{width:340px;height:340px;background:var(--b);bottom:6%;right:28%;animation-delay:-5s}
+.b3{width:280px;height:280px;background:var(--k);bottom:18%;left:-4%;opacity:.35;animation-delay:-9s}
+@keyframes float{50%{transform:translate(30px,-34px) scale(1.08)}}
+.hero-inner{position:relative;padding-top:100px;padding-bottom:80px}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:13px;font-weight:600;color:var(--o);margin:0 0 16px}
+.hero h1{font-size:clamp(50px,9vw,104px);font-weight:700;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bn{font-family:'Noto Sans Bengali',sans-serif;font-size:24px;color:var(--ink);margin:10px 0 18px}
+.lead{font-size:clamp(18px,2.2vw,23px);max-width:640px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);font-size:14px;font-weight:500}
+.chips span:nth-child(1){border-color:var(--g)}.chips span:nth-child(2){border-color:var(--b)}.chips span:nth-child(3){border-color:var(--o)}.chips span:nth-child(4){border-color:var(--k)}
+.cta,.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px -10px var(--p)}
+.btn.primary{background:var(--grad);border:0;color:#0b0b1e}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:34px;display:flex;align-items:baseline;gap:14px}
+h2 span{font:700 15px Inter;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;gap:24px}.two{grid-template-columns:1.6fr 1fr}.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-size:21px;margin-bottom:10px}
+.facts{list-style:none;margin:0;padding:0}.facts li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.facts li:last-child{border:0}
+.facts b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--o)}
+.tile{position:relative;overflow:hidden;transition:transform .25s}.tile:hover{transform:translateY(-6px)}
+.tile::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c,var(--p))}
+.tile:nth-child(1){--c:var(--g)}.tile:nth-child(2){--c:var(--b)}.tile:nth-child(3){--c:var(--p)}.tile:nth-child(4){--c:var(--k)}.tile:nth-child(5){--c:var(--o)}.tile:nth-child(6){--c:var(--g)}
+.tile .ico{font-size:28px;color:var(--c);margin-bottom:8px}.tile p{margin:0;color:var(--muted);font-size:15.5px}.muted{color:var(--muted)}
+.section:nth-of-type(even){background:var(--bg2)}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:0 0 38px 28px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px var(--bg)}
+.when{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--g);padding-top:6px}
+.what h3{font-size:23px}.org{margin:4px 0 8px;color:var(--b);font-weight:600;font-size:15px}.what p:last-child{margin:0;color:var(--muted)}
+.pubs{display:grid;gap:14px;margin:24px 0}.pub{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--p);border-radius:14px;padding:18px 22px}
+.pub h4{margin:0 0 4px;font:600 17px Fraunces,serif}.pub p{margin:0;font-size:14.5px;color:var(--muted)}
+.contact{text-align:center}.contact h2,.contact .links{justify-content:center}.contact .lead{margin:0 auto}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.js .reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.two,.three{grid-template-columns:1fr}.nav nav{display:none}.theme{margin-left:auto}.timeline li{grid-template-columns:1fr;gap:4px}.section{padding:60px 20px}}
+@media(prefers-reduced-motion:reduce){.blob{animation:none}.js .reveal{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top">KZ<span>.</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#focus">Focus</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="theme" aria-label="Toggle dark mode">◐</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">Bandarban · Chittagong Hill Tracts</p>
+      <h1 class="reveal">Kya Zaw Thowai</h1>
+      <p class="bn reveal">ক্য জ থোয়াইং</p>
+      <p class="lead reveal">Development practitioner and researcher turning data into better skills and livelihood outcomes for hill communities.</p>
+      <div class="chips reveal"><span>Skills &amp; Livelihoods</span><span>Machine Learning</span><span>Operations Research</span><span>Game Theory</span></div>
+      <div class="cta reveal">
+        <a class="btn primary" href="#research">Research &amp; publications</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap section">
+    <h2 class="reveal"><span>01</span> About</h2>
+    <div class="grid two">
+      <div class="reveal">
+        <p>I am the <strong>Center In-charge of the EARN Project</strong> at <strong>Tahzingdong</strong>, an environmental and socio-economic development organization. I oversee skills-training centers across Bandarban Sadar, Rowangchhari, Ruma and Thanchi, from reaching learners to registering them and keeping the operation running.</p>
+        <p>Before this I worked as a Research Assistant at <strong>BUET</strong> and as a Business Analyst at <strong>Northern Tosrifa Group</strong>. My Master's in Industrial and Production Engineering at BUET gave me a toolkit in machine learning, operations research and game theory, which I now apply to questions about development in the hills.</p>
+      </div>
+      <aside class="card reveal">
+        <h3>At a glance</h3>
+        <ul class="facts">
+          <li><b>Now</b> Center In-charge, EARN Project</li>
+          <li><b>Organization</b> Tahzingdong</li>
+          <li><b>Education</b> M.Sc. IPE, BUET</li>
+          <li><b>Tools</b> ML · Operations Research · Game Theory</li>
+          <li><b>Languages</b> Bangla · English</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="work" class="wrap section">
+    <h2 class="reveal"><span>02</span> Experience</h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="when">Current</div>
+        <div class="what">
+          <h3>Center In-charge, EARN Project</h3>
+          <p class="org">Tahzingdong · Bandarban</p>
+          <p>Lead field operations across four upazilas: learner outreach and registration, coordination with upazila managers and the cluster team, and monitoring of village-level training centers. Built an Excel-based MIS tracking trainees, trainers, attendance and inventory.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="when">Previous</div>
+        <div class="what">
+          <h3>Research Assistant</h3>
+          <p class="org">Bangladesh University of Engineering and Technology (BUET)</p>
+          <p>Supported academic research in industrial and production engineering, with data-driven modelling and analysis.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="when">Previous</div>
+        <div class="what">
+          <h3>Business Analyst</h3>
+          <p class="org">Northern Tosrifa Group</p>
+          <p>Business and operational analysis in a large manufacturing group.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="focus" class="wrap section">
+    <h2 class="reveal"><span>03</span> Focus areas</h2>
+    <div class="grid three">
+      <article class="card tile reveal"><div class="ico">⛰</div><h3>Hill development</h3><p>Livelihoods, skills and socio-economic change in Bandarban and the wider Chittagong Hill Tracts.</p></article>
+      <article class="card tile reveal"><div class="ico">⚙</div><h3>Operations research</h3><p>Optimization and decision models for planning, allocation and logistics.</p></article>
+      <article class="card tile reveal"><div class="ico">◈</div><h3>Machine learning</h3><p>Predictive modelling and analysis of survey and program data.</p></article>
+      <article class="card tile reveal"><div class="ico">♟</div><h3>Game theory</h3><p>Strategic behaviour, incentives and coordination in economic settings.</p></article>
+      <article class="card tile reveal"><div class="ico">☷</div><h3>Field surveys &amp; MIS</h3><p>Questionnaire design, field data collection and monitoring systems.</p></article>
+      <article class="card tile reveal"><div class="ico">✎</div><h3>Skills &amp; employment</h3><p>Understanding who completes training and who finds work afterwards.</p></article>
+    </div>
+  </section>
+
+  <section id="research" class="wrap section">
+    <h2 class="reveal"><span>04</span> Research &amp; publications</h2>
+    <p class="muted reveal">Full, up-to-date list with citation counts on Google Scholar.</p>
+    <div id="pubs" class="pubs reveal"><p class="muted">Loading publications…</p></div>
+    <p class="reveal"><a class="btn" href="https://scholar.google.com/citations?user=_UkraXYAAAAJ&hl=en" target="_blank" rel="noopener">View Google Scholar profile ↗</a></p>
+  </section>
+
+  <section id="contact" class="wrap section contact">
+    <h2 class="reveal"><span>05</span> Contact</h2>
+    <p class="lead reveal">Interested in collaboration, research or the work in the hills? Reach out.</p>
+    <div class="links reveal">
+      <a class="btn primary" href="https://www.linkedin.com/in/kyazaw/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=_UkraXYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+      <a class="btn" href="https://github.com/kyazaw" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="yr"></span> Kya Zaw Thowai</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+// Add your papers here, e.g. {title:"Paper title",authors:"A, B",venue:"Journal",year:"2025",url:"https://..."}
+var PUBLICATIONS=[];
+</script>
+<script>
+(function(){
+  var root=document.documentElement, key='theme';root.classList.add('js');setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})},1800);
+  try{var s=localStorage.getItem(key);
+    if(s)root.dataset.theme=s;
+    }catch(e){}
+  document.getElementById('theme').addEventListener('click',function(){
+    var n=root.dataset.theme==='dark'?'light':'dark';
+    root.dataset.theme=n;try{localStorage.setItem(key,n)}catch(e){}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  // Publications are read from assets/publications.json so they are easy to edit.
+  var box=document.getElementById('pubs');
+  Promise.resolve(PUBLICATIONS).then(function(list){
+    if(!list.length){box.innerHTML='<p class="muted">Publications are listed on Google Scholar.</p>';return}
+    box.innerHTML='';
+    list.forEach(function(p){
+      var d=document.createElement('div');d.className='pub';
+      var h=document.createElement('h4');
+      if(p.url){var a=document.createElement('a');a.href=p.url;a.target='_blank';a.rel='noopener';a.textContent=p.title;h.appendChild(a)}
+      else h.textContent=p.title;
+      var m=document.createElement('p');
+      m.textContent=[p.authors,p.venue,p.year].filter(Boolean).join(' · ');
+      d.appendChild(h);d.appendChild(m);box.appendChild(d);
+    });
+  }).catch(function(){box.innerHTML='<p class="muted">Publications are listed on Google Scholar.</p>'});
+})();
+
+</script>
+</body>
+</html>
